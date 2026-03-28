@@ -1,0 +1,20 @@
+{
+  "/_not-found": "app/_not-found.js",
+  "/api/cash-ledger/route": "app/api/cash-ledger/route.js",
+  "/api/cash-transactions/[id]/route": "app/api/cash-transactions/[id]/route.js",
+  "/api/gold-inventory/route": "app/api/gold-inventory/route.js",
+  "/api/dashboard/route": "app/api/dashboard/route.js",
+  "/api/cash-transactions/route": "app/api/cash-transactions/route.js",
+  "/api/gold-transactions/route": "app/api/gold-transactions/route.js",
+  "/api/gold-transactions/[id]/route": "app/api/gold-transactions/[id]/route.js",
+  "/api/persons/route": "app/api/persons/route.js",
+  "/api/persons/[id]/route": "app/api/persons/[id]/route.js",
+  "/cash/page": "app/cash/page.js",
+  "/gold/page": "app/gold/page.js",
+  "/page": "app/page.js",
+  "/bill/[id]/page": "app/bill/[id]/page.js",
+  "/persons/[id]/page": "app/persons/[id]/page.js",
+  "/reports/page": "app/reports/page.js",
+  "/persons/page": "app/persons/page.js",
+  "/transactions/page": "app/transactions/page.js"
+}
