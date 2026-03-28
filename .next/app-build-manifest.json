@@ -17,25 +17,6 @@
       "static/css/ab30e4e1152eac12.css",
       "static/chunks/app/layout-3a79e381f4f80ab7.js"
     ],
-    "/bill/[id]/page": [
-      "static/chunks/webpack-011c942ad06e7a4d.js",
-      "static/chunks/fd9d1056-46381ef6f78408e1.js",
-      "static/chunks/938-9de170b1200919b5.js",
-      "static/chunks/main-app-3ffa560e03b2330b.js",
-      "static/chunks/762-fe0a59a22783d2ee.js",
-      "static/chunks/250-7d944e006dda78d3.js",
-      "static/chunks/542-e4f165830ce3e5fb.js",
-      "static/chunks/app/bill/[id]/page-641318d03394f64f.js"
-    ],
-    "/page": [
-      "static/chunks/webpack-011c942ad06e7a4d.js",
-      "static/chunks/fd9d1056-46381ef6f78408e1.js",
-      "static/chunks/938-9de170b1200919b5.js",
-      "static/chunks/main-app-3ffa560e03b2330b.js",
-      "static/chunks/250-7d944e006dda78d3.js",
-      "static/chunks/795-6646eedfa8d3f719.js",
-      "static/chunks/app/page-fd37fa64d4891fb2.js"
-    ],
     "/gold/page": [
       "static/chunks/webpack-011c942ad06e7a4d.js",
       "static/chunks/fd9d1056-46381ef6f78408e1.js",
@@ -53,6 +34,25 @@
       "static/chunks/762-fe0a59a22783d2ee.js",
       "static/chunks/250-7d944e006dda78d3.js",
       "static/chunks/app/cash/page-35e7c2ce2506aa1c.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-011c942ad06e7a4d.js",
+      "static/chunks/fd9d1056-46381ef6f78408e1.js",
+      "static/chunks/938-9de170b1200919b5.js",
+      "static/chunks/main-app-3ffa560e03b2330b.js",
+      "static/chunks/250-7d944e006dda78d3.js",
+      "static/chunks/795-6646eedfa8d3f719.js",
+      "static/chunks/app/page-fd37fa64d4891fb2.js"
+    ],
+    "/bill/[id]/page": [
+      "static/chunks/webpack-011c942ad06e7a4d.js",
+      "static/chunks/fd9d1056-46381ef6f78408e1.js",
+      "static/chunks/938-9de170b1200919b5.js",
+      "static/chunks/main-app-3ffa560e03b2330b.js",
+      "static/chunks/762-fe0a59a22783d2ee.js",
+      "static/chunks/250-7d944e006dda78d3.js",
+      "static/chunks/542-e4f165830ce3e5fb.js",
+      "static/chunks/app/bill/[id]/page-641318d03394f64f.js"
     ],
     "/persons/page": [
       "static/chunks/webpack-011c942ad06e7a4d.js",
