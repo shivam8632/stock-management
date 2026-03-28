@@ -1,4 +1,4 @@
-// File: C:\Users\ASUS\Downloads\stock-asset-manager\stock-asset-manager\src\app\reports\page.tsx
+// File: C:\Users\ASUS\Downloads\stock-management\src\app\reports\page.tsx
 import * as entry from '../../../../src/app/reports/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

@@ -1,4 +1,4 @@
-// File: C:\Users\ASUS\Downloads\stock-asset-manager\stock-asset-manager\src\app\api\persons\route.ts
+// File: C:\Users\ASUS\Downloads\stock-management\src\app\api\persons\route.ts
 import * as entry from '../../../../../src/app/api/persons/route.js'
 import type { NextRequest } from 'next/server.js'
 
